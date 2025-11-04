@@ -1,0 +1,54 @@
+.checklist-container h1 {
+  color: rgba(87, 60, 5, 0.827);
+  text-align: center;
+  margin: 30px;
+  margin-bottom: 30px;
+  font-weight: 700;
+  font-family: sans-serif;
+  border: #e9e3e3 solid 1px;
+  padding: 10px;
+  border-radius: 20px;
+  background-color: rgb(221, 187, 108);
+}
+
+.checklist-container {
+  text-align: left;
+}
+.tasks-container {
+  margin: 30px;
+  text-align: left;
+  background-color: rgb(232, 237, 239);
+  padding: 2px;
+  border-radius: 8px;
+}
+.row {
+  display: flex;
+  align-items: center;
+  margin-bottom: 5px;
+}
+input[type="text"] {
+  flex: 1;
+  padding: 8px;
+  margin-right: 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+.btn.btn-success {
+  min-width: 75px;
+  text-align: left;
+  float: right;
+}
+.empty-checklist {
+  color: rgba(255, 252, 247, 0.827);
+  text-align: center;
+  font-weight: 700;
+  font-family: sans-serif;
+  border: #e9e3e3 solid 1px;
+  padding: 10px;
+  border-radius: 8px;
+  background-color: rgb(182, 137, 59);
+  position: fixed;
+  bottom: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+}
